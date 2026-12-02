@@ -23,9 +23,8 @@ OWF lets you design, test, run, and analyze business processes while integrating
 OWF connects a visual process model to real work:
 
 - **Design** processes with BPMN models and DMN decisions.
-- **Test** paths, data, assignments, and failure behavior.
-- **Run** workflow instances through human and automated activities.
-- **Analyze** current state, data, history, and outcomes.
-- **Integrate** workflows with your application, services, users, and data.
+- **Test and verify** paths, data, assignments, and failure behavior.
+- **Integrate and deploy** workflows with your application, services, users, and data.
+- **Monitor and analyze** current state, data, history, and outcomes.
 
 Start with [What is OWF?](../concepts/what-is-owf.md) if you want the product context first. If you prefer the smallest hands-on example, go straight to [Run your first workflow](run-first-workflow.md).
