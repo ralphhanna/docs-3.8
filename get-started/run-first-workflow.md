@@ -57,4 +57,4 @@ You have seen the basic OWF lifecycle:
 define -> deploy -> start -> wait for work -> complete -> inspect
 ```
 
-Continue with [Design your first workflow](design-first-workflow.md) when you are ready to add data, decisions, and more than one participant.
+Continue with [Design your first workflow](../design-workflows/design-first-workflow.md) when you are ready to add data, decisions, and more than one participant.

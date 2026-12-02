@@ -37,4 +37,4 @@ The most important distinction is between a **model** and an **instance**. A mod
 - Testers who need to verify every path before release.
 - Operators who need to understand configuration, deployment, and monitoring.
 
-Start with [Understand workflows](understand-workflows.md), then follow [Run your first workflow](run-first-workflow.md).
+Start with [Understand workflows](../concepts/understand-workflows.md), then follow [Run your first workflow](run-first-workflow.md).

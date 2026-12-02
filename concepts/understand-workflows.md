@@ -54,4 +54,4 @@ Use history when investigating a surprising path, a missing assignment, or a fai
 
 ## Next step
 
-Follow [Run your first workflow](run-first-workflow.md) to see the smallest useful end-to-end example.
+Follow [Run your first workflow](../get-started/run-first-workflow.md) to see the smallest useful end-to-end example.
