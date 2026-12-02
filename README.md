@@ -6,7 +6,8 @@ This repository contains the initial user-oriented documentation rewrite for Omn
 
 - [Get started](get-started/overview.md)
   - [Run your first workflow](get-started/run-first-workflow.md)
-- [Concepts](concepts/understand-workflows.md)
+- [Concepts](concepts/what-is-owf.md)
+  - Optional background: [What is a workflow?](concepts/what-is-a-workflow.md)
 - [Design workflows](design-workflows/design-first-workflow.md)
   - [Test a workflow](design-workflows/test-workflow.md)
 - [Documentation plan](documentation/documentation-plan.md)
