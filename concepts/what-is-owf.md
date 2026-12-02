@@ -4,15 +4,7 @@ OWF is a Business Process Management (BPM) system that follows industry standard
 
 You use OWF when work must move through several steps, involve different people or systems, collect information, and follow rules. OWF gives that work a visible, repeatable path instead of leaving it scattered across email, screens, and application code.
 
-## See OWF in action
-
-1. **See a full integrated application**  
-   Explore the live demonstration at [demo.omniworkflow.com](https://demo.omniworkflow.com). A demonstration video is coming soon.
-
-2. **Design (model) a workflow**  
-   Follow [Design your first workflow](../design-workflows/design-first-workflow.md) to learn the modeling approach, or watch the [workflow-modeling video](https://omniworkflow.com/videos/#1-modeling).
-
-## What OWF does
+## What OWF does—and how to see it in action
 
 OWF brings four capabilities together:
 
@@ -22,6 +14,14 @@ OWF brings four capabilities together:
 - **Analyze** current state, data, execution history, and outcomes.
 
 OWF also coordinates people and systems through user tasks, forms, services, events, decisions, and application integrations.
+
+You can explore these capabilities in two ways:
+
+1. **See a full integrated application**  
+   Explore the live demonstration at [demo.omniworkflow.com](https://demo.omniworkflow.com). A demonstration video is coming soon.
+
+2. **Design (model) a workflow**  
+   Follow [Design your first workflow](../design-workflows/design-first-workflow.md) to learn the modeling approach, or watch the [workflow-modeling video](https://omniworkflow.com/videos/#1-modeling).
 
 A model describes the process. An instance is one running case of that process.
 
