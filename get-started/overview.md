@@ -1,40 +1,31 @@
-# What is OWF?
+# Start here
 
-OmniWorkflow (OWF) helps an application describe, run, and observe business processes.
+OmniWorkflow (OWF) is open-source Business Process Management software for Node.js. It follows BPMN 2.0 and helps you move from a BPMN diagram to a running workflow.
 
-A workflow is a set of activities connected by rules. It tells OWF what should happen, in what order, what information is needed, who is responsible for each human step, and what should happen when a path succeeds, waits, or fails.
+OWF lets you design, test, run, and analyze business processes while integrating them with your applications.
 
-OWF is built around BPMN, a standard notation for describing processes. You can model a process visually and then execute that model through the OWF engine or through an application integrated with it.
+## Choose your path
 
-## What OWF gives you
+1. **See a real integrated application**  
+   Explore the [HR demonstration application](https://demo.omniworkflow.com), where OWF is integrated into an application for leave requests, approvals, and related work. The demonstration is read-only.
 
-OWF brings together four capabilities:
+2. **Build a workflow online**  
+   Open the [online workflow builder](https://bpmn.omniworkflow.com) to draw a process, check it, test it, and run it without installing anything.
 
-- **Modeling** — describe a process with BPMN.
-- **Execution** — start an instance and let the engine move it through its activities.
-- **Interaction** — collect information and wait for people or external services.
-- **Observation** — inspect state, data, history, and outcomes.
+3. **Learn how to design a workflow**  
+   Read [Design your first workflow](../design-workflows/design-first-workflow.md) and watch the [workflow-modeling video](https://omniworkflow.com/videos/#1-modeling).
 
-These capabilities are useful for processes such as approvals, claims, onboarding, purchasing, service requests, and other work that crosses people and systems.
+4. **Install and integrate OWF**  
+   When you are ready to build your own application, continue through the installation and integration documentation.
 
-## The basic vocabulary
+## What OWF does
 
-| Term | Meaning |
-| --- | --- |
-| Workflow model | The BPMN definition of a process |
-| Workflow instance | One running copy of that model |
-| Activity | A unit of work, such as a user task or service task |
-| Token | The engine's position as it moves through the model |
-| Workflow data | The values carried by an instance |
-| Case ID | A business-facing identifier for finding an instance |
+OWF connects a visual process model to real work:
 
-The most important distinction is between a **model** and an **instance**. A model is the reusable definition. An instance is the execution of that definition for a particular request, customer, employee, or case.
+- **Design** processes with BPMN models and DMN decisions.
+- **Test** paths, data, assignments, and failure behavior.
+- **Run** workflow instances through human and automated activities.
+- **Analyze** current state, data, history, and outcomes.
+- **Integrate** workflows with your application, services, users, and data.
 
-## Who should read this documentation?
-
-- Business analysts and process designers who need to turn a process into a workflow.
-- Developers who need to execute workflows from an application.
-- Testers who need to verify every path before release.
-- Operators who need to understand configuration, deployment, and monitoring.
-
-Start with [Understand workflows](../concepts/understand-workflows.md), then follow [Run your first workflow](run-first-workflow.md).
+Start with [What is OWF?](../concepts/what-is-owf.md) if you want the product context first. If you prefer the smallest hands-on example, go straight to [Run your first workflow](run-first-workflow.md).
