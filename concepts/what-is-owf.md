@@ -10,7 +10,7 @@ You use OWF when work must move through several steps, involve different people 
    Explore the live demonstration at [demo.omniworkflow.com](https://demo.omniworkflow.com). A demonstration video is coming soon.
 
 2. **Design (model) a workflow**  
-   Follow [Design your first workflow](../design-workflows/design-first-workflow.md) to learn the modeling approach. A workflow-design video is coming soon.
+   Follow [Design your first workflow](../design-workflows/design-first-workflow.md) to learn the modeling approach, or watch the [workflow-modeling video](https://omniworkflow.com/videos/#1-modeling).
 
 ## What OWF does
 
