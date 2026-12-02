@@ -1,6 +1,6 @@
 # What is OWF?
 
-OmniWorkflow (OWF) helps people and applications run business processes.
+OWF is a Business Process Management (BPM) system that follows industry standards, including BPMN and DMN. It lets you design, test, run, and analyze workflows while integrating them with your applications.
 
 You use OWF when work must move through several steps, involve different people or systems, collect information, and follow rules. OWF gives that work a visible, repeatable path instead of leaving it scattered across email, screens, and application code.
 
@@ -8,10 +8,12 @@ You use OWF when work must move through several steps, involve different people 
 
 OWF brings four capabilities together:
 
-- **Describe work** with a BPMN workflow model.
-- **Run work** by creating and progressing workflow instances.
-- **Coordinate people and systems** through user tasks, forms, services, events, and decisions.
-- **Explain what happened** through current state, data, and execution history.
+- **Design** work with BPMN workflow models and DMN decisions.
+- **Test** workflows and verify their paths before they are put into use.
+- **Run** work by creating and progressing workflow instances.
+- **Analyze** current state, data, execution history, and outcomes.
+
+OWF also coordinates people and systems through user tasks, forms, services, events, decisions, and application integrations.
 
 A model describes the process. An instance is one running case of that process.
 
@@ -29,12 +31,13 @@ Examples include approvals, claims, onboarding, purchasing, service requests, an
 
 ## What you need to know
 
-You do not need to learn every BPMN symbol before using OWF. Start with the outcome you want, then describe the people, systems, information, decisions, and exceptions involved.
+You do not need to learn every BPMN or DMN concept before using OWF. Start with the outcome you want, then describe the people, systems, information, decisions, and exceptions involved.
 
 The rest of the documentation introduces those ideas when they become useful:
 
 - [Run your first workflow](../get-started/run-first-workflow.md) shows the smallest end-to-end example.
 - [Design your first workflow](../design-workflows/design-first-workflow.md) adds data, assignment, decisions, and exceptions.
+- [Test a workflow](../design-workflows/test-workflow.md) shows how to verify behavior before release.
 
 ## Curious about the word “workflow”?
 
