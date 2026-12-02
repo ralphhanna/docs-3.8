@@ -6,14 +6,14 @@ You use OWF when work must move through several steps, involve different people 
 
 ## What OWF does—and how to see it in action
 
-OWF brings four capabilities together:
+OWF takes a process through four connected stages:
 
-- **Design** work with BPMN workflow models and DMN decisions.
-- **Test** workflows and verify their paths before they are put into use.
-- **Run** work by creating and progressing workflow instances.
-- **Analyze** current state, data, execution history, and outcomes.
+- **Design** the work with BPMN workflow models and DMN decisions.
+- **Test and verify** the model and its meaningful paths before it is put into use.
+- **Integrate and deploy** the workflow with your application, services, users, and data.
+- **Monitor and analyze** current state, data, execution history, rationale, and outcomes.
 
-OWF also coordinates people and systems through user tasks, forms, services, events, decisions, and application integrations.
+Across these stages, OWF coordinates people and systems through user tasks, forms, services, events, decisions, and application integrations.
 
 You can explore these capabilities in two ways:
 
