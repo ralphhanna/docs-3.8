@@ -4,6 +4,14 @@ OWF is a Business Process Management (BPM) system that follows industry standard
 
 You use OWF when work must move through several steps, involve different people or systems, collect information, and follow rules. OWF gives that work a visible, repeatable path instead of leaving it scattered across email, screens, and application code.
 
+## See OWF in action
+
+1. **See a full integrated application**  
+   Explore the live demonstration at [demo.omniworkflow.com](https://demo.omniworkflow.com). A demonstration video is coming soon.
+
+2. **Design (model) a workflow**  
+   Follow [Design your first workflow](../design-workflows/design-first-workflow.md) to learn the modeling approach. A workflow-design video is coming soon.
+
 ## What OWF does
 
 OWF brings four capabilities together:
