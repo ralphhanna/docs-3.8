@@ -10,7 +10,7 @@ OWF lets you design, test, run, and analyze business processes while integrating
    Explore the [HR demonstration application](https://demo.omniworkflow.com), where OWF is integrated into an application for leave requests, approvals, and related work. The demonstration is read-only.
 
 2. **Build a workflow online**  
-   Open the [online workflow builder](https://bpmn.omniworkflow.com) to draw a process, check it, test it, and run it without installing anything.
+   Open the [online workflow builder](https://try.omniworkflow.com) to draw a process, check it, test it, and run it without installing anything.
 
 3. **Learn how to design a workflow**  
    Read [Design your first workflow](../design-workflows/design-first-workflow.md) and watch the [workflow-modeling video](https://omniworkflow.com/videos/#1-modeling).
