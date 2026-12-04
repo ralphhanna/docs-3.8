@@ -1,41 +1,24 @@
-# Build workflows with an AI agent
+# Build with an AI agent
 
-OWF provides machine-readable guidance so an AI agent can work with a specific server without guessing its capabilities.
+OWF can be explored and extended with help from an AI agent. Treat the workflow model as a business artifact that requires review.
 
-## Start with the server
+## Start from the server guidance
 
-Read the server's `/llms.txt` first. It describes the server's API, services, connectors, user groups, rules, and workflow-building guide.
+Point the agent to the server's `/llms.txt` guidance, `/ai/key` and its permitted scope, and the versioned API description such as `/api/v3/openapi.json`. Use the paths exposed by the server you are actually using.
 
-For an authenticated server, use the person's temporary agent link, such as `/ai/key`. The agent acts with the permissions the person granted and never with more access than that person has.
+## A safe build loop
 
-## Use the server's contracts
+Ask the agent to inspect available models and constraints, describe the intended process, build or update BPMN and DMN artifacts, run structural checks, fix reported problems, save a named version, test representative paths, run a case with non-sensitive data, and report the resulting instance, activities, decisions, and rationale.
 
-Use the server's OpenAPI document for API operations:
-
-```
-GET https://<server>/api/v3/openapi.json
-```
-
-Use the API rather than assuming that a browser action or an invented route exists.
-
-## Follow the build-and-test loop
-
-1. Read `/llms.txt` and the guide it points to.
-2. Write the model: steps, owners, forms, decisions, and exceptions.
-3. Check the model with the server.
-4. Fix what the server reports and check again.
-5. Save the model.
-6. Write scenarios and save them.
-7. Run the tests in the engine.
-8. When a test fails, inspect the case's rationale.
-9. Fix the model or test, then repeat until the result is acceptable.
-10. Give the user the model link and test results exactly as the server reported them.
-
-A model that parses is not necessarily a model that behaves correctly.
+The human owner reviews data handling, assignments, integrations, and the release decision.
 
 ## Safety boundaries
 
-- Treat the HR demonstration as read-only.
-- Do not put secrets in a model or prompt.
-- Do not claim a test passed unless the server reported it.
-- Confirm before making changes to a shared or public server.
+- Use demo or synthetic data while exploring.
+- Do not provide secrets the agent does not need.
+- Require confirmation before publishing or deleting production models.
+- Require confirmation before external side effects.
+- Ask the agent to distinguish verified results from proposed commands.
+- Preserve model versions and test evidence for review and rollback.
+
+Try the online experience at [try.omniworkflow.com](https://try.omniworkflow.com).

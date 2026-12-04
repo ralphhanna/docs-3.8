@@ -1,54 +1,27 @@
-# Integrate OWF with your application
+# Integrate OWF with your app
 
-OWF can run inside a Node.js application or as a separate workflow server that your application calls.
+OWF can run inside an application or as a separate workflow service. Choose the boundary that fits deployment, ownership, and scaling needs.
 
-## Choose a deployment shape
+## Define the boundary
 
-### Embed the engine
+When embedded, workflow execution stays close to application code. As a separate server, OWF can serve multiple applications and be operated independently.
 
-Embed OWF when the application and workflow engine share a process, deployment, and data boundary. This is useful when you want direct access to the engine and your application controls the surrounding UI and services.
+Make ownership explicit:
 
-### Run a separate server
+- the application owns identity and authentication;
+- OWF owns models, instances, activities, and execution state;
+- applications and services own their business records;
+- the integration contract defines exchanged data; and
+- persistence determines what survives a restart.
 
-Run OWF separately when you want an independent workflow service, a dedicated web application, or multiple applications to use the same workflow runtime.
+## Case lifecycle
 
-In both cases, define which system owns:
+An integration normally selects a model version, starts an instance with validated input, shows or assigns current work, completes tasks or receives events, invokes services, inspects state and history, and reads the final outcome.
 
-- users and authentication;
-- business records;
-- workflow data;
-- persistence and backups; and
-- the API contract between systems.
+Treat the case ID and instance ID as durable references. Do not expose only a screen label or internal activity name.
 
-## Start and interact with workflows
+## Service contracts
 
-An application typically:
+Document request and response data, timeout, retries, idempotency, error categories, correlation, and compensation. Keep credentials outside models. See [Connectors and services](connectors-and-services.md).
 
-1. starts an instance with validated input;
-2. receives a case or instance identifier;
-3. presents available user work;
-4. completes tasks with validated data;
-5. sends or receives messages and signals; and
-6. reads current state, history, and outcome.
-
-Use the OWF API or client library appropriate to the deployment. Keep application authentication and authorization explicit; do not treat a workflow identifier as permission to access a case.
-
-## Integrate services
-
-Service tasks may call application services, delegates, or connectors. Define:
-
-- the input and output contract;
-- timeout and retry behavior;
-- idempotency and duplicate handling;
-- authentication and secret ownership; and
-- the failure or compensation path.
-
-## Scale safely
-
-OWF supports concurrent workflow execution and multi-server deployments. Use shared durable persistence and a deployment strategy that ensures all servers use compatible models, configuration, and authentication rules.
-
-## Next
-
-- [Connectors and services](connectors-and-services.md)
-- [Monitor and analyze](../operate/monitor-and-analyze.md)
-- [Production readiness](../operate/production-checklist.md)
+OWF supports concurrent execution and multi-server deployments. Shared durable state, compatible configuration and model versions, and deliberate event routing are required before adding servers.

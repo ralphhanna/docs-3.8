@@ -1,48 +1,19 @@
-# Monitor and analyze workflows
+# Monitor and analyze
 
-Monitoring answers what is happening now. Analysis explains what happened and what should improve.
+Monitoring answers what is happening now. Analysis answers what keeps happening and what should change.
 
-## Monitor current work
+## Monitor active work
 
-Track:
+Make it possible to find active instances, current activities, assigned and unassigned tasks, timers and waiting events, pending messages, failed service calls, escalations, approaching deadlines, and cases that stopped progressing.
 
-- active workflow instances;
-- current activities and waiting states;
-- assigned and unassigned user tasks;
-- timers, messages, and signals waiting to be received;
-- failed or escalated work; and
-- instances approaching a deadline.
+Use a durable case or instance identifier when moving from an alert to investigation.
 
-Use a business-facing case ID where people need to find a case, and retain the engine's instance identifier for technical support.
+## Inspect history and rationale
 
-## Analyze history and rationale
+Retain the history needed to answer which path was taken, what data was present at a decision point, who completed a task, which service calls failed, what timer or event changed the path, and which model version ran the case.
 
-Use execution history to understand the path a case took. Use rationale to explain which activity ran, which condition matched, and why the instance moved to its current state.
+Rationale should explain why a decision or transition occurred without exposing secrets or unnecessary personal data.
 
-When investigating an issue, record:
+## Analyze the process
 
-- the model version;
-- instance and case identifiers;
-- current state;
-- relevant data values;
-- history and rationale; and
-- external calls or messages involved.
-
-## Measure outcomes
-
-Useful measures include:
-
-- time from start to completion;
-- time spent waiting at each activity;
-- volume by outcome;
-- failure and escalation rates;
-- rework or compensation frequency; and
-- service latency and error rate.
-
-Metrics should answer a business question. Avoid collecting numbers that nobody will use.
-
-## Improve the process
-
-Use findings to improve the model, forms, assignments, service boundaries, or tests. Every change that affects a business path should add or update a scenario.
-
-Continue with [Production readiness](production-checklist.md).
+Useful measures include completion time, time waiting for each role or service, rework and escalation rates, retry and failure rates, volume by outcome, and manual recovery. Use them to improve models, assignments, forms, and services.

@@ -1,33 +1,21 @@
 # Connectors and services
 
-A connector is the boundary between a workflow and an external service.
+Connectors and delegates are the boundary between a workflow and an external API, database, queue, file service, or internal application service.
 
-## Prefer explicit contracts
+## Define a contract
 
-For every connector, document:
+Document the operation, request and response shape, authentication, timeout, retry policy, idempotency behavior, failure categories, and workflow response for each failure. Prefer a versioned contract; for HTTP services, publish an OpenAPI document or equivalent.
 
-- the operation it calls;
-- required inputs and returned outputs;
-- authentication method;
-- timeout and retry policy;
-- rate limits;
-- idempotency behavior; and
-- the workflow path for failure.
+## Keep secrets out of models
 
-OWF can use connectors described by an OpenAPI document. Treat the document as the contract, and keep secrets in the application or deployment secret store rather than in the workflow model.
+Do not put passwords, tokens, private keys, or environment-specific URLs in BPMN or DMN. Resolve them through deployment configuration or a secret manager.
 
-## Keep service tasks safe
+## Make retries safe
 
-A service task may be retried or repeated after a timeout. Design external operations so that a duplicate request is safe, or record an idempotency key with the business operation.
+Retries are safe only when repeating the operation is safe. Use an idempotency key for operations such as creating an order, charging a customer, or sending a notification.
 
-Do not assume that a timeout means the external service did nothing. The workflow must define how to reconcile an uncertain result.
+For each failure choose whether to retry, wait for an operator, take an alternate path, compensate, or fail with a clear reason.
 
-## Delegate application-specific behavior
+## Delegates and observability
 
-Use a delegate when the operation belongs to the host application or needs application-specific context. Keep the delegate small and test its inputs, outputs, and failure behavior.
-
-## Observe the boundary
-
-Record enough information to diagnose a failed service without logging secrets or unnecessary personal data. The workflow history should make clear which service path ran and what decision followed.
-
-Continue with [Monitor and analyze](../operate/monitor-and-analyze.md).
+Keep delegates small and observable. Validate inputs, call the dependency, return structured results, and report failures with enough context to diagnose the case without leaking sensitive data. Record correlation IDs and monitor latency, retries, failures, and cases waiting on external systems.

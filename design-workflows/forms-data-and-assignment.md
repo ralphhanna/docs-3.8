@@ -1,58 +1,29 @@
 # Forms, data, and assignment
 
-A workflow becomes useful when it makes the work and the information at each step explicit.
+A useful workflow makes information and ownership explicit.
 
-## Define data before the form
+## Define the data
 
-For each activity, identify:
+Identify inputs at case start, values collected by user tasks, calculated values, decision inputs, and final outputs. Use stable names and document the meaning, type, and required status of important values.
 
-- the values that enter the workflow;
-- the values the user must provide;
-- the values a service calculates;
-- the values a decision reads; and
-- the values the final outcome must preserve.
+## Design forms around decisions
 
-Use stable, meaningful names. Keep the data contract visible in the model and in the application that starts or completes the workflow.
+Collect only what the next step needs. For each field define its label, type, allowed values, validation, required status, visibility, and owning activity. Keep routing rules in a decision or application service so they can be tested independently.
 
-## Design forms around a decision
+## Make assignment visible
 
-A form should collect only the information needed to complete the activity or make the next decision.
+For every user task, answer:
 
-For every field, document:
+1. Who may see it?
+2. Who may claim or receive it?
+3. Who may complete it?
+4. What happens if it is not completed on time?
+5. What data is written when it completes?
 
-- its name and type;
-- whether it is required;
-- who may see or edit it;
-- how it is validated; and
-- what happens when the value is missing or invalid.
+Assignment may use a user, role, group, queue, or application rule. The host application owns authentication and authorization; the workflow describes work and ownership.
 
-Do not hide business rules only in a form. The workflow and its tests must still explain what happens when data is incomplete or changed.
+## Keep the boundary clear
 
-## Assign work deliberately
+OWF stores workflow state according to its persistence configuration. Your application remains the source of truth for identity, customer records, billing, and access policy unless you intentionally model those concerns in the workflow.
 
-A user task should identify who is expected to act. Distinguish between:
-
-- who may see the work;
-- who may claim it;
-- who may complete it; and
-- what happens when the expected person is unavailable.
-
-Use users, groups, roles, and candidate rules consistently with the host application's authorization model.
-
-## Keep application and workflow data separate
-
-The application may own customer records, identities, and permissions. The workflow should carry the values it needs to make progress and should refer back to the application when it needs authoritative data.
-
-Avoid copying sensitive or rapidly changing records into every workflow instance unless the process requires a historical snapshot.
-
-## Review checklist
-
-Before testing, confirm:
-
-- every user task has a usable form;
-- required fields are validated;
-- assignment rules are understandable;
-- service tasks document their inputs and outputs; and
-- the model and application use the same field names.
-
-Continue with [Test and verify a workflow](test-workflow.md).
+Before testing, confirm that every input has an owner, every user task has an assignment rule, invalid data has a defined path, and sensitive data follows your application's policy.
