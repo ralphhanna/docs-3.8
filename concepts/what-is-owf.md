@@ -15,6 +15,10 @@ OWF takes a process through four connected stages:
 
 Across these stages, OWF coordinates people and systems through user tasks, forms, services, events, decisions, and application integrations.
 
+The OWF Engine is lightweight while still providing a rich set of workflow capabilities. Its core component provides workflow persistence, with MongoDB support for durable, long-running cases. Database plugins also support SQLite and in-memory execution; SQLite suits lightweight deployments, while in-memory mode is intended for evaluation and testing and does not survive restarts.
+
+OWF supports concurrent workflow execution and horizontal scaling across multiple servers, allowing applications to distribute work while sharing durable workflow state. It supports BPMN 2.0 and DMN standards, with advanced features including escalation, transactions, and compensation.
+
 You can explore these capabilities in two ways:
 
 1. **See a full integrated application**  
