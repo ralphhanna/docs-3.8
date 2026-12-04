@@ -2,21 +2,21 @@
 
 OmniWorkflow (OWF) is open-source Business Process Management software for Node.js. It follows BPMN 2.0 and helps you move from a BPMN diagram to a running workflow.
 
-OWF lets you design, test, run, and analyze business processes while integrating them with your applications.
+OWF lets you design, test, integrate, deploy, monitor, and analyze business processes while connecting them with your applications.
 
-## Choose your path
+## Choose your journey
 
-1. **See a real integrated application**  
-   Explore the [HR demonstration application](https://demo.omniworkflow.com), where OWF is integrated into an application for leave requests, approvals, and related work. The demonstration is read-only.
+**A. Try your model online**  
+Open the [online workflow builder](https://try.omniworkflow.com). Choose from more than 100 existing models, have your AI agent build one, or handcraft your own.
 
-2. **Build a workflow online**  
-   Open the [online workflow builder](https://try.omniworkflow.com) to draw a process, check it, test it, and run it without installing anything.
+**B. Install locally**  
+Run OWF natively with Node.js or deploy it with Docker. Continue to the [installation documentation](https://bpmnserver.github.io/bpmn-server/setup/) when you are ready to run it on your own machine or server.
 
-3. **Learn how to design a workflow**  
-   Read [Design your first workflow](../design-workflows/design-first-workflow.md) and watch the [workflow-modeling video](https://omniworkflow.com/videos/#1-modeling).
+**C. Integrate with your app**  
+[Integrate OWF with your application](https://bpmnserver.github.io/bpmn-server/integrate/) by embedding the engine or connecting to an OWF server through its APIs, users, services, and data.
 
-4. **Install and integrate OWF**  
-   When you are ready to build your own application, continue through the installation and integration documentation.
+**See a real app in action**  
+Explore the [HR demonstration application](https://demo.omniworkflow.com), where OWF is integrated into an application for leave requests, approvals, and related work. The demonstration is read-only.
 
 ## What OWF does
 
